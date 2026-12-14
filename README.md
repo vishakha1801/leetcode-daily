@@ -10,6 +10,6 @@ solutions for the leetcode daily challenge in python3.
 
 | Challenge date | Problem | Difficulty | Solution |
 |---|---|---|---|
-| Dec 11 | [3983. Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | Medium | [Python](2026/12/3983.py) |
-| Dec 12 | [3732. Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Medium | [Python](2026/12/3732.py) |
-| Dec 13 | [1844. Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | [Python](2026/12/1844.py) |
+| Dec 11 | [3983. Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | Medium | [Link](2026/12/3983.py) |
+| Dec 12 | [3732. Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Medium | [Link](2026/12/3732.py) |
+| Dec 13 | [1844. Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | [Link](2026/12/1844.py) |
