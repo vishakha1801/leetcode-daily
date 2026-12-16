@@ -14,3 +14,4 @@ solutions for the leetcode daily challenge in python3.
 | Dec 12 | [3732. Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Medium | [Link](2026/12/3732.py) |
 | Dec 13 | [1844. Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | [Link](2026/12/1844.py) |
 | Dec 14 | [2088. Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | Hard | [Link](2026/12/2088.py) |
+| Dec 15 | [1992. Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | Medium | [Link](2026/12/1992.py) |
