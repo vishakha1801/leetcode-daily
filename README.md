@@ -16,3 +16,4 @@ solutions for the leetcode daily challenge in python3.
 | Dec 14 | [2088. Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | Hard | [Link](2026/12/2088.py) |  |
 | Dec 15 | [1992. Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | Medium | [Link](2026/12/1992.py) |  |
 | Dec 16 | [3738. Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium | [Link](2026/12/3738.py) | ☑️ |
+| Dec 19 | [1961. Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | [Link](2026/12/1961.py) |  |
