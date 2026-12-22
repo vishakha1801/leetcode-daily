@@ -18,3 +18,4 @@ solutions for the leetcode daily challenge in python3.
 | Dec 16 | [3738. Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium | [Link](2026/12/3738.py) | ☑️ |
 | Dec 19 | [1961. Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | [Link](2026/12/1961.py) |  |
 | Dec 20 | [2104. Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) | Medium | [Link](2026/12/2104.py) | ☑️ |
+| Dec 22 | [3545. Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy | [Link](2026/12/3545.py) |  |
