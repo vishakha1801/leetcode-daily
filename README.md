@@ -20,3 +20,4 @@ solutions for the leetcode daily challenge in python3.
 | Dec 20 | [2104. Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) | Medium | [Link](2026/12/2104.py) | ☑️ |
 | Dec 22 | [3545. Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy | [Link](2026/12/3545.py) |  |
 | Dec 24 | [319. Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Medium | [Link](2026/12/319.py) |  |
+| Dec 25 | [672. Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | Medium | [Link](2026/12/672.py) | ☑️ |
