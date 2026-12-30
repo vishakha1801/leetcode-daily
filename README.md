@@ -25,3 +25,4 @@ solutions for the leetcode daily challenge in python3.
 | Dec 25 | [672. Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | Medium | [Link](2026/12/672.py) | ☑️ |
 | Dec 26 | [3842. Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Easy | [Link](2026/12/3842.py) |  |
 | Dec 27 | [3894. Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | Easy | [Link](2026/12/3894.py) |  |
+| Dec 30 | [2053. Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | [Link](2026/12/2053.py) |  |
