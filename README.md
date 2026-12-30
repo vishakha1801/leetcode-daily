@@ -4,7 +4,7 @@ solutions for the leetcode daily challenge in python3.
 
 **started:** december 12, 2026
 
-**current streak:** 4 days 🔥 (december 24–27, 2026)
+**current streak:** 1 day 🔥 (december 30, 2026)
 
 **leetcode:** [vishakhapathak16](https://leetcode.com/u/vishakhapathak16/)
 
