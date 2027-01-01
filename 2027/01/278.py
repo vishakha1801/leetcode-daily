@@ -9,7 +9,7 @@ class Solution:
         hi = n
 
         while lo <= hi:
-            mid = (lo + hi) // 2
+            mid = lo + (hi - lo) // 2
 
             if isBadVersion(mid):
                 hi = mid - 1
