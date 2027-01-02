@@ -4,7 +4,7 @@ solutions for the leetcode daily challenge in python3.
 
 **started:** december 12, 2026
 
-**current streak:** 3 days 🔥 (december 30, 2026 – january 1, 2027)
+**current streak:** 4 days 🔥 (december 30, 2026 – january 2, 2027)
 
 **leetcode:** [vishakhapathak16](https://leetcode.com/u/vishakhapathak16/)
 
@@ -33,3 +33,4 @@ solutions for the leetcode daily challenge in python3.
 | Challenge date | Problem | Difficulty | Solution | To Revisit |
 |---|---|---|---|:---:|
 | Jan 1 | [278. First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy | [Link](2027/01/278.py) |  |
+| Jan 2 | [1796. Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string/) | Easy | [Link](2027/01/1796.py) |  |
